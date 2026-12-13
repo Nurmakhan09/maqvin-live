@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "accent": "#18D4ED",
+  "button": "#FFCE31",
+  "music": 1,
+  "engine": 1,
+  "boost": 1,
+  "zoom": 0,
+  "mirror": true,
+  "highlights": true,
+  "liveTitleKz": "Жарыс түрі",
+  "liveTitleRu": "Режим",
+  "levels": [
+    {
+      "id": "classic",
+      "kz": "Классика",
+      "ru": "Классика",
+      "laps": 5,
+      "straight": 600,
+      "radius": 190,
+      "bank": 24,
+      "pace": 1,
+      "defense": 1,
+      "grip": 1,
+      "wear": 1,
+      "damage": 1,
+      "nitro": 1
+    },
+    {
+      "id": "sprint",
+      "kz": "Спринт",
+      "ru": "Спринт",
+      "laps": 3,
+      "straight": 670,
+      "radius": 174,
+      "bank": 21,
+      "pace": 1.01,
+      "defense": 1,
+      "grip": 1.04,
+      "wear": 0.85,
+      "damage": 0.9,
+      "nitro": 1.14
+    },
+    {
+      "id": "endurance",
+      "kz": "Марафон",
+      "ru": "Марафон",
+      "laps": 8,
+      "straight": 720,
+      "radius": 220,
+      "bank": 26,
+      "pace": 1.02,
+      "defense": 1.04,
+      "grip": 1,
+      "wear": 1.13,
+      "damage": 1,
+      "nitro": 1
+    }
+  ],
+  "drivers": [],
+  "text": []
+}
