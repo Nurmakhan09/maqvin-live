@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "accent": "#18D4ED",
   "button": "#FFCE31",
   "music": 1,
@@ -10,6 +10,7 @@
   "zoom": 0,
   "mirror": true,
   "highlights": true,
+  "maxHighlights": 16,
   "liveTitleKz": "Жарыс түрі",
   "liveTitleRu": "Режим",
   "levels": [
