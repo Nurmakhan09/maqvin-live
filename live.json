@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "accent": "#18D4ED",
   "button": "#FFCE31",
   "music": 1,
   "engine": 1,
   "boost": 1,
+  "brake": 1,
   "zoom": 0,
   "mirror": true,
   "highlights": true,
@@ -58,6 +59,15 @@
       "nitro": 1
     }
   ],
-  "drivers": [],
+  "drivers": [
+    { "name": "Франческо", "paint": "#D11217", "style": 6, "number": 1 },
+    { "name": "Шторм", "paint": "#191C26", "style": 7, "number": 20 },
+    { "name": "Кинг", "paint": "#0F8AD6", "style": 1, "number": 43 },
+    { "name": "Шу Тодороки", "paint": "#E6E8ED", "style": 5, "number": 7 },
+    { "name": "Рауль", "paint": "#144CC2", "style": 3, "number": 6 },
+    { "name": "Док Хадсон", "paint": "#14296B", "style": 2, "number": 51 },
+    { "name": "Круз", "paint": "#E6B80D", "style": 4, "number": 51 },
+    { "name": "Чик Хикс", "paint": "#3D9E24", "style": 0, "number": 86 }
+  ],
   "text": []
 }
